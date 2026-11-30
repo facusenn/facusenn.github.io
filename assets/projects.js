@@ -118,6 +118,19 @@ window.PROJECTS = [
 
 window.HACKATHONS = [
   {
+    title: 'Demeter — Ensayos a campo con datos e IA',
+    year: 'AlepHack 2026 · equipo de 3',
+    description:
+      'Plataforma para que un productor diseñe y analice ensayos a campo con rigor estadístico ' +
+      'sin saber estadística: propone bloques y franjas según su maquinaria, limpia los datos del ' +
+      'monitor de rinde y le dice cuánto rindió más el tratamiento, cuánto ganó y qué tan seguro es. ' +
+      'Estuve a cargo del backend: API en FastAPI, datos satelitales y climáticos (NDVI de ' +
+      'Sentinel-2, Earth Engine, NASA POWER), limpieza de rindes, análisis estadístico (OLS) y un ' +
+      'asistente con IA que ayuda a cargar el ensayo.',
+    tags: ['Python', 'FastAPI', 'pandas', 'statsmodels', 'Datos satelitales', 'IA generativa'],
+    icon: 'leaf',
+  },
+  {
     title: 'SOMA — Historial de salud con IA',
     year: 'Shippear 2026',
     description:
