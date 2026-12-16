@@ -119,7 +119,7 @@ window.PROJECTS = [
 window.HACKATHONS = [
   {
     title: 'Demeter — Ensayos a campo con datos e IA',
-    year: 'AlepHack 2026 · equipo de 3',
+    year: 'Hackathon Aleph 2026 · equipo de 3',
     description:
       'Plataforma para que un productor diseñe y analice ensayos a campo con rigor estadístico ' +
       'sin saber estadística: propone bloques y franjas según su maquinaria, limpia los datos del ' +
