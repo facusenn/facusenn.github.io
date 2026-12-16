@@ -127,7 +127,7 @@ window.HACKATHONS = [
       'Estuve a cargo del backend: API en FastAPI, datos satelitales y climáticos (NDVI de ' +
       'Sentinel-2, Earth Engine, NASA POWER), limpieza de rindes, análisis estadístico (OLS) y un ' +
       'asistente con IA que ayuda a cargar el ensayo.',
-    tags: ['Python', 'FastAPI', 'pandas', 'statsmodels', 'Datos satelitales', 'IA generativa'],
+    tags: ['Python', 'FastAPI', 'statsmodels', 'Datos satelitales', 'IA generativa'],
     icon: 'leaf',
   },
   {
