@@ -129,6 +129,7 @@ window.HACKATHONS = [
       'asistente con IA que ayuda a cargar el ensayo.',
     tags: ['Python', 'FastAPI', 'statsmodels', 'Datos satelitales', 'IA generativa'],
     icon: 'leaf',
+    link: 'https://demeter.errantes.online',
   },
   {
     title: 'SOMA — Historial de salud con IA',
