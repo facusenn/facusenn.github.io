@@ -7,7 +7,7 @@
 <meta name="description" content="CV de Facundo Senn, diseñador y desarrollador web de Rosario, Argentina.">
 <meta property="og:title" content="Facundo Senn - Diseño y desarrollo web">
 <meta property="og:description" content="Sitios publicados, experiencia y contacto.">
-<meta property="og:image" content="https://facusenn.github.io/cv/errante-presupuesto.jpg">
+<meta property="og:image" content="https://facusenn.github.io/cv/peloco.jpg">
 <link rel="icon" href="foto.jpg">
 <style>
 @font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -31,31 +31,32 @@ h1{font-size:clamp(64px,12vw,184px);font-stretch:80%;line-height:.86;letter-spac
 .pdf:hover{transform:translateY(-3px)}
 .photo{position:relative;overflow:hidden}
 .photo img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:38% 50%}
-.work h3{font-size:clamp(44px,6.4vw,92px);font-stretch:85%;line-height:.9;letter-spacing:-.02em}
-.kind{font-weight:600;margin-top:12px;font-size:18px}
-.work p:not(.kind){margin-top:14px;max-width:52ch}
-.visit{display:inline-flex;align-items:center;gap:10px;font-weight:700;margin-top:22px;font-size:17px;text-decoration:none;padding:11px 20px;border-radius:99px;transition:transform .2s}
+.skip{font-weight:600;margin-left:14px;white-space:nowrap;display:inline-block;margin-top:14px}
+.story{--bar:44px;display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);padding:0 var(--u)}
+.stage{grid-column:2;grid-row:1;position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center}
+.steps{grid-column:1;grid-row:1}
+.step{min-height:100vh;display:flex;align-items:center}
+.step>div{max-width:42ch}
+.js .step>div{opacity:.18;transform:translateY(18px);transition:opacity .45s,transform .45s}
+.js .step.on>div{opacity:1;transform:none}
+.frame{width:100%;border-radius:12px;overflow:hidden;box-shadow:0 34px 70px -22px #000a}
+.bar{display:flex;align-items:center;height:var(--bar);padding:0 18px;background:#1a1210;color:#fff;font-size:15px;font-weight:600;text-decoration:none}
+.bar:hover{text-decoration:underline}
+.view{position:relative;height:min(calc(100svh - 150px),calc((100vw - 2*var(--u))*.42));overflow:hidden;background:#fff}
+.view img{position:absolute;inset:0 0 auto 0;width:100%;height:auto;opacity:0;transition:opacity .4s;will-change:transform}
+.view picture{display:contents}.view picture:first-child img{opacity:1}
+.js .view img{opacity:0}.js .view img.on{opacity:1}
+.view .phone{width:auto;height:100%;left:50%;translate:-50% 0;box-shadow:0 0 0 100vw #29331a}
+.story h2{font-size:clamp(52px,7vw,108px);font-stretch:85%;line-height:.9;letter-spacing:-.02em}
+.story h2 a{text-decoration:none}.story h2 a:hover{text-decoration:underline;text-decoration-thickness:4px}
+.story h3{font-size:clamp(30px,3.2vw,48px);font-stretch:88%;letter-spacing:-.02em;line-height:1.02}
+.kind{font-weight:600;margin-top:14px}
+.story p:not(.kind){margin-top:16px;font-size:clamp(17px,1.35vw,20px)}
+.visit{display:inline-flex;align-items:center;gap:10px;font-weight:700;margin-top:24px;text-decoration:none;padding:12px 20px;border-radius:99px}
 .visit svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.2}
-.visit:hover{transform:translateY(-3px)}
-.errante .visit{background:var(--khaki);color:#4f0705}.peloco .visit{background:#34130a;color:#fff}.soma .visit{background:var(--mint);color:var(--deep)}
-.work h3 a{text-decoration:none}.work h3 a:hover{text-decoration:underline;text-decoration-thickness:4px}
-.shot{display:block}
-.shot{border-radius:14px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.errante{background:var(--red);color:#f3ead0;padding:calc(var(--u)*1.2) var(--u);display:grid;grid-template-columns:1fr 1.55fr;gap:var(--u);align-items:center}
-.errante h3{color:var(--khaki)}
-.stage{position:relative;padding:0 9% 7% 0}
-.stage .desk{box-shadow:0 30px 60px -20px #00000099}
-.stage .phone{position:absolute;right:0;bottom:0;width:25%;border:5px solid var(--olive);border-radius:22px;box-shadow:0 24px 40px -12px #000000b0}
-.split{display:grid;grid-template-columns:1fr 1fr}
-.split article{padding:calc(var(--u)*1.1) var(--u);display:flex;flex-direction:column}
-.split .shot{margin-top:40px}
-.split .grow{flex:1}
-.peloco{background:var(--peach);color:#34130a}
-.peloco .shot{box-shadow:0 24px 50px -18px #6b2a1499}
-.soma{background:var(--deep);color:#d7eceb}
-.soma h3{color:var(--mint)}
-.soma .shot{box-shadow:0 24px 60px -10px #4fe0cf40}
-@media (hover:hover){article:hover .shot:not(.phone){transform:translateY(-6px)}article:hover .phone{transform:translateY(-14px)}}
+.errante{background:var(--red);color:#f3ead0}.errante h2,.errante h3{color:var(--khaki)}.errante .visit{background:var(--khaki);color:#4f0705}
+.peloco{background:var(--peach);color:#34130a}.peloco .visit{background:#34130a;color:#fff}
+.soma{background:var(--deep);color:#d7eceb}.soma h2,.soma h3{color:var(--mint)}.soma .visit{background:var(--mint);color:var(--deep)}
 .bio{padding:calc(var(--u)*1.2) var(--u);display:grid;grid-template-columns:1.5fr 1fr;gap:var(--u)}
 .bio h2{font-size:clamp(36px,4vw,56px);margin-bottom:28px}
 .bio h2:not(:first-child){margin-top:52px}
@@ -67,36 +68,33 @@ dt{font-weight:700}dd{margin-bottom:16px}
  .hero{grid-template-columns:1fr;min-height:0}.photo{order:-1;height:78vw;max-height:440px}.photo img{object-position:50% 25%}
  .hero-text{padding-top:32px}
  h1{font-size:23vw}
- .errante,.split,.bio{grid-template-columns:1fr}
- .errante .stage{order:2}
+ .bio{grid-template-columns:1fr}
+ .story{display:block;--bar:38px}
+ .stage{z-index:1;height:auto;margin:0 calc(-1*var(--u));background:inherit;padding-bottom:0}
+ .story{background-clip:padding-box}
+ .errante .stage{background:var(--red)}.peloco .stage{background:var(--peach)}.soma .stage{background:var(--deep)}
+ .frame{border-radius:0;box-shadow:0 14px 26px -14px #0009}
+ .view{height:min(66vw,46svh)}
+ .step{min-height:78svh}
  .jobs li{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-@page{size:210mm 297mm;margin:0}
-@media print{
- *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
- body{font-size:8.7pt;line-height:1.4}
- .pdf{display:none}
- .hero{grid-template-columns:1fr 58mm;min-height:0;height:69mm}
- .hero-text{padding:10mm 8mm 8mm 12mm;gap:0}
- .photo{order:0;height:auto;max-height:none}.photo img{object-position:42% 50%}
- h1{font-size:62pt}.role{font-size:15pt;margin-top:3mm}
- .intro{font-size:9.2pt;max-width:none}
- .contact{font-size:8.7pt;margin-top:2.5mm;gap:.5mm 5mm}
- .work h3{font-size:29pt}.kind{font-size:9.2pt;margin-top:1.5mm}
- .work p:not(.kind){margin-top:1.5mm}.visit{font-size:8.7pt;margin-top:2mm;padding:1.1mm 3.2mm;gap:1.6mm}.visit svg{width:2.6mm;height:2.6mm}
- .errante{grid-template-columns:66mm 1fr;gap:8mm;padding:0 12mm;height:65mm}
- .stage{padding:0 18mm 0 0}.stage .phone{width:24mm;border-width:.7mm;border-radius:3mm;bottom:-3mm}
- .shot{border-radius:2mm}.shot,.stage .desk,.stage .phone,.split .shot{box-shadow:none}
- .split{grid-template-columns:1fr 1fr;height:69mm}
- .split article{padding:7mm 8mm 0 12mm;overflow:hidden}.split .soma{padding:7mm 12mm 0 8mm}
- .split .shot{margin-top:4mm;border-radius:2mm 2mm 0 0}
- .bio{grid-template-columns:1.5fr 1fr;gap:9mm;padding:7mm 12mm 0;height:93mm;overflow:hidden}
- .bio h2{font-size:16pt;margin-bottom:2mm}.bio h2:not(:first-child){margin-top:2.5mm}
- .bio h3{font-size:9.2pt}
- .jobs li{grid-template-columns:20mm 1fr;gap:0 3mm;padding:1.5mm 0;border-top-width:.3mm}
- dd{margin-bottom:.8mm}
+@media print{.stage{position:static;height:auto}.step{min-height:0;padding:12px 0}.js .step>div{opacity:1;transform:none}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+@media (max-width:600px){
+ .view{height:46svh}
+ .view .phone{width:100%;height:auto;left:0;translate:none;box-shadow:none}
+ .contact{gap:0 24px;margin-top:14px}.contact a,.skip{display:inline-block;padding:9px 0}
+ .skip{margin-top:6px}
 }
+@media (min-width:821px) and (max-height:520px){
+ .view{height:calc(100svh - 76px)}
+ .story h2{font-size:48px}.story h3{font-size:28px}.story p:not(.kind){font-size:15px;margin-top:10px}.visit{margin-top:14px}
+}
+@media (max-width:600px) and (max-height:620px){.view{height:38svh}}
+@media (pointer:coarse){.contact a,.skip{display:inline-block;padding:9px 0}}
+.contact{align-items:baseline}.contact li{line-height:1.55}
+.story{overflow:clip}
+.visit{white-space:nowrap}@media (max-width:360px){.visit{font-size:15px;padding:11px 16px}}
 </style>
 </head>
 <body>
@@ -113,42 +111,35 @@ dt{font-weight:700}dd{margin-bottom:16px}
         <li><a href="https://github.com/facusenn">github.com/facusenn</a></li>
         <li>Rosario, Argentina</li>
       </ul>
-      <a class="pdf" href="Facundo-Senn-CV-Diseno-Web.pdf">Descargar CV en PDF</a>
+      <a class="pdf" href="Facundo-Senn-CV-Diseno-Web.pdf">Descargar CV en PDF</a> <a class="skip" href="#experiencia">Ir a experiencia</a>
     </div>
   </div>
   <div class="photo"><img src="foto.jpg" width="640" height="640" alt="Facundo Senn"></div>
 </header>
-<section class="work" aria-label="Sitios publicados">
-  <article class="errante">
-    <div>
-      <h3><a href="https://errantes.ar" target="_blank" rel="noopener">Errante</a></h3>
-      <p class="kind">Estudio de tatuajes, 2026</p>
-      <p>Portfolio, presupuestador, turnos, tienda y panel de administración. Para cotizar se toca la zona en una figura del cuerpo, se elige el tamaño y el precio estimado aparece al instante. Adaptado a celular, con modo claro y oscuro.</p>
-      <a class="visit" href="https://errantes.ar" target="_blank" rel="noopener">errantes.ar<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a>
-    </div>
-    <div class="stage">
-      <a class="shot desk" href="https://errantes.ar/presupuesto" target="_blank" rel="noopener"><img src="errante-presupuesto.jpg" width="1372" height="868" alt="Presupuestador de Errante, con la espalda marcada en la figura y el precio estimado"></a>
-      <a class="shot phone" href="https://errantes.ar" target="_blank" rel="noopener"><img src="errante-movil.jpg" width="484" height="788" alt="Portada de Errante en celular"></a>
-    </div>
-  </article>
-  <div class="split">
-    <article class="peloco">
-      <div class="grow"><h3><a href="https://errantes.online" target="_blank" rel="noopener">Peloco</a></h3>
-      <p class="kind">Turnos para peluquería, hackatón DonWeb Day 2026</p>
-      <p>Sitio de demostración con servicios, equipo y reserva online. Un asistente con IA toma turnos por la web y por WhatsApp.</p>
-      <a class="visit" href="https://errantes.online" target="_blank" rel="noopener">errantes.online<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></div>
-      <a class="shot" href="https://errantes.online" target="_blank" rel="noopener"><img src="peloco.jpg" width="1372" height="868" alt="Portada de Peloco, con el equipo ilustrado"></a>
-    </article>
-    <article class="soma">
-      <div class="grow"><h3><a href="https://soma-2sxx.onrender.com/" target="_blank" rel="noopener">SOMA</a></h3>
-      <p class="kind">Historial de salud por voz, hackatón Shippear 2026</p>
-      <p>Aplicación web para registrar síntomas y estudios hablando: se mantiene apretado un botón y se cuenta qué pasó.</p>
-      <a class="visit" href="https://soma-2sxx.onrender.com/" target="_blank" rel="noopener">soma-2sxx.onrender.com<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></div>
-      <a class="shot" href="https://soma-2sxx.onrender.com/" target="_blank" rel="noopener"><img src="soma.jpg" width="1372" height="868" alt="Pantalla principal de SOMA, con un botón grande para registrar por voz"></a>
-    </article>
-  </div>
+<section class="story errante" aria-label="Errante">
+  <div class="stage"><div class="frame"><a class="bar" href="https://errantes.ar" target="_blank" rel="noopener">errantes.ar</a><div class="view"><picture><source media="(max-width:600px)" srcset="cel-errante-1.jpg" width="485" height="992"><img src="errante-1.jpg" width="1280" height="2332" alt="Portada de Errante" data-url="errantes.ar" data-href="https://errantes.ar"></picture><picture><source media="(max-width:600px)" srcset="cel-errante-2.jpg" width="485" height="992"><img src="errante-2.jpg" width="869" height="1128" alt="Presupuestador de Errante, con la espalda marcada y el precio estimado" data-url="errantes.ar/presupuesto" data-href="https://errantes.ar/presupuesto" loading=lazy></picture><picture><source media="(max-width:600px)" srcset="cel-errante-3.jpg" width="485" height="992"><img src="errante-3.jpg" width="852" height="950" alt="Portfolio de Errante" data-url="errantes.ar/portfolio" data-href="https://errantes.ar/portfolio" loading=lazy></picture><picture><source media="(max-width:600px)" srcset="cel-errante-4.jpg" width="485" height="992"><img src="errante-movil.jpg" width="484" height="788" alt="Portada de Errante en celular" data-url="errantes.ar" data-href="https://errantes.ar" class=phone loading=lazy></picture></div></div></div>
+  <div class="steps"><div class="step"><div><h2><a href="https://errantes.ar" target="_blank" rel="noopener">Errante</a></h2><p class="kind">Estudio de tatuajes, 2026</p><p>La portada va directo a lo que la persona vino a buscar: ver trabajos, saber cuánto sale y sacar un turno. El recorrido completo se explica en tres pasos.</p></div></div>
+<div class="step"><div><h3>El precio, antes de escribir</h3><p>Se marca la zona en una figura del cuerpo, se elige tamaño y estilo, y el estimado aparece al instante. Desde ahí mismo se reserva el turno.</p></div></div>
+<div class="step"><div><h3>Los trabajos, por estilo</h3><p>Portfolio con filtros por categoría y un trabajo destacado. El estudio administra fotos, precios y reservas desde un panel propio.</p></div></div>
+<div class="step"><div><h3>Pensado también para el celular</h3><p>La misma página se reordena para usarla con una mano: botones anchos y la reserva siempre a la vista.</p><a class="visit" href="https://errantes.ar" target="_blank" rel="noopener">errantes.ar<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></div></div>
+</div>
 </section>
-<section class="bio">
+<section class="story peloco" aria-label="Peloco">
+  <div class="stage"><div class="frame"><a class="bar" href="https://errantes.online" target="_blank" rel="noopener">errantes.online</a><div class="view"><picture><source media="(max-width:600px)" srcset="cel-peloco-1.jpg" width="485" height="992"><img src="peloco-1.jpg" width="1265" height="1040" alt="Portada de Peloco, con el equipo ilustrado" data-url="errantes.online" data-href="https://errantes.online" loading=lazy></picture><picture><source media="(max-width:600px)" srcset="cel-peloco-2.jpg" width="500" height="1130"><img src="peloco-2.jpg" width="1183" height="1018" alt="Pantalla de reserva de Peloco, con servicio, profesional y calendario" data-url="errantes.online/reservar" data-href="https://errantes.online/reservar" loading=lazy></picture><picture><source media="(max-width:600px)" srcset="cel-peloco-3.jpg" width="485" height="992"><img src="peloco-3.jpg" width="827" height="960" alt="Página de una profesional de Peloco" data-url="errantes.online/equipo/lucia" data-href="https://errantes.online/equipo/lucia" loading=lazy></picture></div></div></div>
+  <div class="steps"><div class="step"><div><h2><a href="https://errantes.online" target="_blank" rel="noopener">Peloco</a></h2><p class="kind">Turnos para peluquería, hackatón DonWeb Day 2026</p><p>Sitio de demostración para una peluquería. La portada presenta al equipo y ofrece dos caminos: elegir día y hora, o consultarle a un asistente con IA que toma el turno por la web o por WhatsApp.</p></div></div>
+<div class="step"><div><h3>Reservar en tres decisiones</h3><p>Qué te querés hacer, con quién y cuándo. El calendario muestra solo los horarios donde el servicio entra completo.</p></div></div>
+<div class="step"><div><h3>Cada profesional, con sus trabajos</h3><p>Desde un trabajo que te gustó pasás a reservar ese mismo servicio con esa misma persona.</p><a class="visit" href="https://errantes.online" target="_blank" rel="noopener">errantes.online<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></div></div>
+</div>
+</section>
+<section class="story soma" aria-label="SOMA">
+  <div class="stage"><div class="frame"><a class="bar" href="https://soma-2sxx.onrender.com" target="_blank" rel="noopener">soma-2sxx.onrender.com</a><div class="view"><picture><source media="(max-width:600px)" srcset="cel-soma-1.jpg" width="485" height="992"><img src="soma-1.jpg" width="1239" height="972" alt="Pantalla principal de SOMA" data-url="soma-2sxx.onrender.com" data-href="https://soma-2sxx.onrender.com" loading=lazy></picture><picture><source media="(max-width:600px)" srcset="cel-soma-2.jpg" width="485" height="992"><img src="soma-2.jpg" width="1230" height="966" alt="Historial de SOMA en línea de tiempo" data-url="soma-2sxx.onrender.com/historial" data-href="https://soma-2sxx.onrender.com/historial" loading=lazy></picture><picture><source media="(max-width:600px)" srcset="cel-soma-3.jpg" width="485" height="992"><img src="soma-3.jpg" width="1230" height="966" alt="Estudios de SOMA con evolución de valores" data-url="soma-2sxx.onrender.com/estudios" data-href="https://soma-2sxx.onrender.com/estudios" loading=lazy></picture></div></div></div>
+  <div class="steps"><div class="step"><div><h2><a href="https://soma-2sxx.onrender.com" target="_blank" rel="noopener">SOMA</a></h2><p class="kind">Historial de salud por voz, hackatón Shippear 2026</p><p>Aplicación para registrar síntomas y estudios hablando. La pantalla principal gira alrededor de un solo gesto: mantener apretado y contar qué pasó.</p></div></div>
+<div class="step"><div><h3>Lo que contaste, en orden</h3><p>Cada registro queda en una línea de tiempo, con filtros por tipo y período. Debajo se conserva la frase original.</p></div></div>
+<div class="step"><div><h3>Los estudios, comparados</h3><p>Los valores de laboratorio se ven en un gráfico y contra su rango, para llegar a la consulta con la información ordenada.</p><a class="visit" href="https://soma-2sxx.onrender.com" target="_blank" rel="noopener">soma-2sxx.onrender.com<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></div></div>
+</div>
+</section>
+
+<section class="bio" id="experiencia">
   <div><h2>Experiencia</h2><ul class="jobs"><li><p class="when">2021 a hoy</p><div><h3>Fundador y desarrollador, Taltrast</h3><p>Emprendimiento propio. Diseño y desarrollo de productos, de la idea a la producción.</p></div></li>
 <li><p class="when">2023 a hoy</p><div><h3>QA tester, proyectos personales y open source</h3><p>Pruebas funcionales, exploratorias y de regresión en apps web y mobile. Seguimiento de bugs.</p></div></li>
 <li><p class="when">2025 a 2026</p><div><h3>Técnico de mantenimiento e IT, Funpark</h3><p>Soporte técnico a usuarios, redes y mantenimiento de equipos.</p></div></li>
@@ -167,5 +158,33 @@ dt{font-weight:700}dd{margin-bottom:16px}
     </dl></div>
 </section>
 </main>
+<script>
+(function(){
+  var still=matchMedia('(prefers-reduced-motion: reduce)'), stories=[].map.call(document.querySelectorAll('.story'),function(s){
+    return {el:s,stage:s.querySelector('.stage'),view:s.querySelector('.view'),bar:s.querySelector('.bar'),imgs:s.querySelectorAll('.view img'),steps:s.querySelectorAll('.step'),now:-1};
+  }), queued=false;
+  document.documentElement.classList.add('js');
+  function draw(){
+    queued=false;
+    var vh=innerHeight, narrow=innerWidth<=820;
+    stories.forEach(function(s){
+      var box=s.el.getBoundingClientRect(); if(box.bottom<-vh||box.top>2*vh) return;
+      // línea de lectura: centro del espacio libre para el texto
+      var mid=narrow?(s.stage.offsetHeight+vh)/2:vh/2, k=0, p=0;
+      s.steps.forEach(function(st,i){var r=st.getBoundingClientRect(); if(mid>=r.top){k=i;p=(mid-r.top)/r.height;}});
+      if(k!==s.now){
+        s.now=k;
+        s.steps.forEach(function(st,i){st.classList.toggle('on',i===k);});
+        s.imgs.forEach(function(im,i){im.classList.toggle('on',i===k);});
+        s.bar.textContent=s.imgs[k].dataset.url; s.bar.href=s.imgs[k].dataset.href;
+      }
+      var im=s.imgs[k], room=Math.max(0,im.offsetHeight-s.view.clientHeight), t=Math.min(1,Math.max(0,(p-.2)/.65));
+      im.style.transform=still.matches?'none':'translateY('+(-room*t)+'px)';
+    });
+  }
+  function ask(){if(!queued){queued=true;requestAnimationFrame(draw);}}
+  addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);addEventListener('load',ask);draw();
+})();
+</script>
 </body>
 </html>
